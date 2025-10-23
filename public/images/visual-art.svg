@@ -1,0 +1,102 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="canvasGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f7fafc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#edf2f7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="brushGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ff6b35;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#ff6b35;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f8f9fa"/>
+  
+  <!-- Canvas Frame -->
+  <rect x="50" y="40" width="300" height="220" fill="url(#frameGrad)" rx="8"/>
+  <rect x="60" y="50" width="280" height="200" fill="url(#canvasGrad)" rx="4"/>
+  
+  <!-- Arabic Calligraphy Elements -->
+  <g transform="translate(80, 80)">
+    <!-- Arabic Text Style -->
+    <path d="M0,20 Q20,0 40,20 Q60,40 80,20 Q100,0 120,20" 
+          stroke="#2d3748" stroke-width="3" fill="none" opacity="0.8"/>
+    <path d="M10,40 Q30,20 50,40 Q70,60 90,40 Q110,20 130,40" 
+          stroke="#4a5568" stroke-width="2" fill="none" opacity="0.6"/>
+  </g>
+  
+  <!-- Korean Traditional Pattern -->
+  <g transform="translate(200, 120)">
+    <!-- Dancheong Pattern -->
+    <circle cx="0" cy="0" r="15" fill="#e53e3e" opacity="0.7"/>
+    <circle cx="20" cy="0" r="12" fill="#3182ce" opacity="0.7"/>
+    <circle cx="40" cy="0" r="10" fill="#38a169" opacity="0.7"/>
+    <circle cx="10" cy="20" r="8" fill="#d69e2e" opacity="0.7"/>
+    <circle cx="30" cy="20" r="6" fill="#805ad5" opacity="0.7"/>
+  </g>
+  
+  <!-- Paint Brushes -->
+  <g transform="translate(120, 180)">
+    <!-- Brush 1 -->
+    <rect x="0" y="0" width="4" height="40" fill="#8b4513"/>
+    <ellipse cx="2" cy="-5" rx="8" ry="12" fill="#2d3748"/>
+    <circle cx="2" cy="-15" r="3" fill="url(#brushGlow)"/>
+    
+    <!-- Brush 2 -->
+    <rect x="15" y="5" width="3" height="35" fill="#654321"/>
+    <ellipse cx="16.5" cy="0" rx="6" ry="10" fill="#4a5568"/>
+    <circle cx="16.5" cy="-8" r="2" fill="#ff6b35"/>
+    
+    <!-- Brush 3 -->
+    <rect x="28" y="8" width="3" height="32" fill="#8b4513"/>
+    <ellipse cx="29.5" cy="3" rx="5" ry="8" fill="#2d3748"/>
+    <circle cx="29.5" cy="-3" r="2" fill="#38a169"/>
+  </g>
+  
+  <!-- Paint Palette -->
+  <g transform="translate(250, 180)">
+    <ellipse cx="0" cy="0" rx="35" ry="25" fill="#f7fafc" stroke="#2d3748" stroke-width="2"/>
+    <!-- Paint Colors -->
+    <circle cx="-15" cy="-8" r="4" fill="#e53e3e"/>
+    <circle cx="0" cy="-12" r="4" fill="#3182ce"/>
+    <circle cx="15" cy="-8" r="4" fill="#38a169"/>
+    <circle cx="-10" cy="8" r="4" fill="#d69e2e"/>
+    <circle cx="10" cy="8" r="4" fill="#805ad5"/>
+    <!-- Thumb hole -->
+    <ellipse cx="20" cy="0" rx="6" ry="8" fill="#f8f9fa"/>
+  </g>
+  
+  <!-- Decorative Elements -->
+  <g opacity="0.3">
+    <!-- Arabic Geometric Pattern -->
+    <g transform="translate(320, 60)">
+      <polygon points="0,0 10,5 0,10 -10,5" fill="#d69e2e"/>
+      <polygon points="0,15 10,20 0,25 -10,20" fill="#e53e3e"/>
+    </g>
+    
+    <!-- Korean Taegeuk Symbol -->
+    <g transform="translate(80, 200)">
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#2d3748" stroke-width="1"/>
+      <path d="M-12,0 A12,12 0 0,1 12,0 A6,6 0 0,1 0,0 A6,6 0 0,1 -12,0" 
+            fill="#e53e3e" opacity="0.6"/>
+      <path d="M12,0 A12,12 0 0,1 -12,0 A6,6 0 0,1 0,0 A6,6 0 0,1 12,0" 
+            fill="#3182ce" opacity="0.6"/>
+    </g>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="30" text-anchor="middle" font-family="Arial, sans-serif" 
+        font-size="16" font-weight="bold" fill="#2d3748">الفن التشكيلي</text>
+  <text x="200" y="285" text-anchor="middle" font-family="Arial, sans-serif" 
+        font-size="12" fill="#4a5568">Visual Art</text>
+  
+  <!-- Animated Elements -->
+  <animateTransform attributeName="transform" type="rotate" 
+                    values="0 200 150;2 200 150;0 200 150" 
+                    dur="6s" repeatCount="indefinite"/>
+</svg>

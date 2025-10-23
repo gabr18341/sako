@@ -1,0 +1,34 @@
+{
+  "navigation": {
+    "home": "Home",
+    "culture": "SAKO Spirit of Culture & Heritage",
+    "rhythm": "SAKO Double Rhythm",
+    "studio": "SAKO Art Studio",
+    "flavors": "SAKO Flavors",
+    "language": "SAKO Language & Study Opportunities",
+    "library": "Library",
+    "news": "SAKO Flash News",
+    "content": "SAKO Content Creation",
+    "partners": "Our Partners"
+  },
+  "hero": {
+    "title": "SAKO",
+    "subtitle": "Saudi-Korean Cultural Bridge",
+    "description": "A bilingual media platform for cultural, artistic, and intellectual exchange between Saudi Arabia and Korea"
+  },
+  "about": {
+    "title": "About SAKO",
+    "vision": {
+      "title": "Vision",
+      "content": "To become the premier platform for cultural and intellectual communication between Saudi Arabia and Korea"
+    },
+    "mission": {
+      "title": "Mission",
+      "content": "Providing rich and diverse trilingual content (Arabic-Korean-English) in the fields of art, heritage, language, and people's stories"
+    }
+  },
+  "footer": {
+    "description": "SAKO - A Saudi-Korean cultural bridge connecting two civilizations",
+    "rights": "All rights reserved © 2024 SAKO"
+  }
+}

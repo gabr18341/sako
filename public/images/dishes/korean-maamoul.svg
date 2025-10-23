@@ -1,0 +1,178 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="plateGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F3F4F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5E7EB;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="maamoulGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FCD34D;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F59E0B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D97706;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="sesameGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FBBF24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F59E0B;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#1F2937"/>
+  
+  <!-- Traditional Korean table mat -->
+  <rect x="50" y="50" width="300" height="200" fill="#8B4513" rx="10" opacity="0.8"/>
+  <rect x="60" y="60" width="280" height="180" fill="#A0522D" rx="8" opacity="0.6"/>
+  
+  <!-- Decorative Korean pattern on mat -->
+  <g fill="#D97706" opacity="0.4">
+    <circle cx="100" cy="100" r="3"/>
+    <circle cx="150" cy="100" r="3"/>
+    <circle cx="200" cy="100" r="3"/>
+    <circle cx="250" cy="100" r="3"/>
+    <circle cx="300" cy="100" r="3"/>
+    
+    <circle cx="100" cy="200" r="3"/>
+    <circle cx="150" cy="200" r="3"/>
+    <circle cx="200" cy="200" r="3"/>
+    <circle cx="250" cy="200" r="3"/>
+    <circle cx="300" cy="200" r="3"/>
+  </g>
+  
+  <!-- Traditional Korean ceramic plate -->
+  <ellipse cx="200" cy="150" rx="120" ry="80" fill="url(#plateGradient)"/>
+  <ellipse cx="200" cy="150" rx="115" ry="75" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+  
+  <!-- Korean ceramic pattern -->
+  <g fill="#3B82F6" opacity="0.3">
+    <path d="M120,150 Q140,130 160,150 Q180,170 200,150 Q220,130 240,150 Q260,170 280,150" stroke="#3B82F6" stroke-width="2" fill="none"/>
+    <circle cx="140" cy="150" r="2"/>
+    <circle cx="180" cy="150" r="2"/>
+    <circle cx="220" cy="150" r="2"/>
+    <circle cx="260" cy="150" r="2"/>
+  </g>
+  
+  <!-- Korean-style Maamoul cookies -->
+  <!-- Center piece -->
+  <g transform="translate(200,150)">
+    <ellipse cx="0" cy="0" rx="25" ry="20" fill="url(#maamoulGradient)"/>
+    <!-- Korean-style decorative pattern -->
+    <g fill="#8B4513" opacity="0.6">
+      <circle cx="0" cy="-8" r="2"/>
+      <circle cx="-8" cy="0" r="2"/>
+      <circle cx="8" cy="0" r="2"/>
+      <circle cx="0" cy="8" r="2"/>
+    </g>
+    <!-- Sesame seeds -->
+    <g fill="url(#sesameGradient)">
+      <ellipse cx="-10" cy="-5" rx="1.5" ry="1"/>
+      <ellipse cx="10" cy="-5" rx="1.5" ry="1"/>
+      <ellipse cx="-5" cy="5" rx="1.5" ry="1"/>
+      <ellipse cx="5" cy="5" rx="1.5" ry="1"/>
+    </g>
+  </g>
+  
+  <!-- Surrounding maamoul pieces -->
+  <g transform="translate(150,120)">
+    <ellipse cx="0" cy="0" rx="20" ry="16" fill="url(#maamoulGradient)"/>
+    <g fill="#8B4513" opacity="0.6">
+      <path d="M-10,-5 Q0,-10 10,-5 Q0,0 -10,-5" />
+      <path d="M-10,5 Q0,0 10,5 Q0,10 -10,5" />
+    </g>
+    <g fill="url(#sesameGradient)">
+      <ellipse cx="-8" cy="-3" rx="1" ry="0.8"/>
+      <ellipse cx="8" cy="-3" rx="1" ry="0.8"/>
+      <ellipse cx="0" cy="3" rx="1" ry="0.8"/>
+    </g>
+  </g>
+  
+  <g transform="translate(250,120)">
+    <ellipse cx="0" cy="0" rx="20" ry="16" fill="url(#maamoulGradient)"/>
+    <g fill="#8B4513" opacity="0.6">
+      <circle cx="-6" cy="-4" r="1.5"/>
+      <circle cx="6" cy="-4" r="1.5"/>
+      <circle cx="0" cy="4" r="1.5"/>
+    </g>
+    <g fill="url(#sesameGradient)">
+      <ellipse cx="-6" cy="0" rx="1" ry="0.8"/>
+      <ellipse cx="6" cy="0" rx="1" ry="0.8"/>
+    </g>
+  </g>
+  
+  <g transform="translate(150,180)">
+    <ellipse cx="0" cy="0" rx="20" ry="16" fill="url(#maamoulGradient)"/>
+    <g fill="#8B4513" opacity="0.6">
+      <rect x="-8" y="-2" width="16" height="1"/>
+      <rect x="-8" y="1" width="16" height="1"/>
+      <circle cx="-10" cy="0" r="1"/>
+      <circle cx="10" cy="0" r="1"/>
+    </g>
+    <g fill="url(#sesameGradient)">
+      <ellipse cx="-5" cy="-5" rx="1" ry="0.8"/>
+      <ellipse cx="5" cy="-5" rx="1" ry="0.8"/>
+      <ellipse cx="0" cy="5" rx="1" ry="0.8"/>
+    </g>
+  </g>
+  
+  <g transform="translate(250,180)">
+    <ellipse cx="0" cy="0" rx="20" ry="16" fill="url(#maamoulGradient)"/>
+    <g fill="#8B4513" opacity="0.6">
+      <path d="M-12,0 Q-6,-8 0,0 Q6,-8 12,0 Q6,8 0,0 Q-6,8 -12,0" />
+    </g>
+    <g fill="url(#sesameGradient)">
+      <ellipse cx="-8" cy="-2" rx="1" ry="0.8"/>
+      <ellipse cx="8" cy="-2" rx="1" ry="0.8"/>
+      <ellipse cx="-4" cy="4" rx="1" ry="0.8"/>
+      <ellipse cx="4" cy="4" rx="1" ry="0.8"/>
+    </g>
+  </g>
+  
+  <!-- Korean tea cup -->
+  <g transform="translate(320,100)">
+    <ellipse cx="0" cy="15" rx="15" ry="8" fill="#8B4513"/>
+    <rect x="-12" y="5" width="24" height="15" fill="#A0522D"/>
+    <ellipse cx="0" cy="5" rx="12" ry="6" fill="#D2691E"/>
+    <!-- Tea -->
+    <ellipse cx="0" cy="7" rx="10" ry="4" fill="#22C55E" opacity="0.8"/>
+    <!-- Handle -->
+    <path d="M15,10 Q25,10 25,15 Q25,20 15,20" stroke="#8B4513" stroke-width="3" fill="none"/>
+    <!-- Steam -->
+    <g stroke="#F3F4F6" stroke-width="1" fill="none" opacity="0.6">
+      <path d="M-5,0 Q-3,-5 -5,-10">
+        <animate attributeName="opacity" values="0.6;0;0.6" dur="2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0,0 Q2,-5 0,-10">
+        <animate attributeName="opacity" values="0;0.6;0" dur="2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M5,0 Q7,-5 5,-10">
+        <animate attributeName="opacity" values="0.6;0;0.6" dur="2s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+  
+  <!-- Korean chopsticks -->
+  <g transform="translate(100,200)">
+    <rect x="0" y="0" width="60" height="2" fill="#8B4513"/>
+    <rect x="0" y="5" width="60" height="2" fill="#8B4513"/>
+    <rect x="0" y="0" width="4" height="7" fill="#A0522D"/>
+    <rect x="56" y="0" width="4" height="7" fill="#A0522D"/>
+  </g>
+  
+  <!-- Decorative Korean elements -->
+  <g transform="translate(80,80)" fill="#EF4444" opacity="0.6">
+    <!-- Korean flower pattern -->
+    <circle cx="0" cy="0" r="8"/>
+    <circle cx="-6" cy="-6" r="4"/>
+    <circle cx="6" cy="-6" r="4"/>
+    <circle cx="-6" cy="6" r="4"/>
+    <circle cx="6" cy="6" r="4"/>
+  </g>
+  
+  <!-- Crumbs and powdered sugar -->
+  <g fill="#FCD34D" opacity="0.4">
+    <circle cx="130" cy="200" r="1"/>
+    <circle cx="270" cy="200" r="1"/>
+    <circle cx="180" cy="210" r="0.8"/>
+    <circle cx="220" cy="210" r="0.8"/>
+    <circle cx="160" cy="190" r="0.6"/>
+    <circle cx="240" cy="190" r="0.6"/>
+  </g>
+</svg>

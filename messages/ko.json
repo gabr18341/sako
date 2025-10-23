@@ -1,0 +1,34 @@
+{
+  "navigation": {
+    "home": "홈",
+    "culture": "SAKO 문화와 전통의 영혼",
+    "rhythm": "SAKO 이중 리듬",
+    "studio": "SAKO 아트 스튜디오",
+    "flavors": "SAKO 맛",
+    "language": "SAKO 언어 및 학습 기회",
+    "library": "도서관",
+    "news": "SAKO 플래시 뉴스",
+    "content": "SAKO 콘텐츠 제작",
+    "partners": "파트너"
+  },
+  "hero": {
+    "title": "SAKO",
+    "subtitle": "사우디-한국 문화 다리",
+    "description": "사우디아라비아와 한국 간의 문화, 예술, 지식 교류를 위한 이중 언어 미디어 플랫폼"
+  },
+  "about": {
+    "title": "SAKO 소개",
+    "vision": {
+      "title": "비전",
+      "content": "사우디아라비아와 한국 간의 문화적, 지적 소통을 위한 최고의 플랫폼이 되는 것"
+    },
+    "mission": {
+      "title": "미션",
+      "content": "예술, 전통, 언어, 사람들의 이야기 분야에서 풍부하고 다양한 삼개국어(아랍어-한국어-영어) 콘텐츠 제공"
+    }
+  },
+  "footer": {
+    "description": "SAKO - 두 문명을 연결하는 사우디-한국 문화 다리",
+    "rights": "모든 권리 보유 © 2024 SAKO"
+  }
+}

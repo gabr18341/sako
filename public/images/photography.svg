@@ -1,0 +1,147 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cameraGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d3748;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a202c;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="lensGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#4a5568;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#2d3748;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a202c;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="flashGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff6b35;stop-opacity:0.8" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f7fafc"/>
+  
+  <!-- Desert Background (Saudi) -->
+  <g opacity="0.3">
+    <path d="M0,200 Q100,180 200,200 Q300,220 400,200 L400,300 L0,300 Z" fill="#d69e2e"/>
+    <circle cx="350" cy="60" r="25" fill="#ffd700" opacity="0.6"/>
+  </g>
+  
+  <!-- Mountains Background (Korean) -->
+  <g opacity="0.3">
+    <path d="M0,150 L50,100 L100,130 L150,80 L200,110 L250,70 L300,100 L350,60 L400,90 L400,300 L0,300 Z" 
+          fill="#4a5568"/>
+  </g>
+  
+  <!-- Main Camera -->
+  <g transform="translate(150, 120)">
+    <!-- Camera Body -->
+    <rect x="0" y="0" width="100" height="60" rx="8" fill="url(#cameraGrad)"/>
+    
+    <!-- Lens -->
+    <circle cx="35" cy="30" r="25" fill="url(#lensGrad)"/>
+    <circle cx="35" cy="30" r="20" fill="#1a202c"/>
+    <circle cx="35" cy="30" r="15" fill="#2d3748"/>
+    <circle cx="35" cy="30" r="8" fill="#000"/>
+    
+    <!-- Lens Reflection -->
+    <circle cx="30" cy="25" r="3" fill="#fff" opacity="0.6"/>
+    <circle cx="32" cy="27" r="1.5" fill="#fff" opacity="0.8"/>
+    
+    <!-- Camera Details -->
+    <rect x="70" y="10" width="25" height="15" rx="3" fill="#4a5568"/>
+    <circle cx="85" cy="35" r="3" fill="#e53e3e"/>
+    <rect x="75" y="45" width="15" height="8" rx="2" fill="#2d3748"/>
+    
+    <!-- Flash -->
+    <rect x="10" y="5" width="15" height="8" rx="2" fill="url(#flashGrad)"/>
+    
+    <!-- Strap -->
+    <path d="M0,20 Q-10,15 -15,25 Q-10,35 0,30" stroke="#8b4513" stroke-width="3" fill="none"/>
+    <path d="M100,20 Q110,15 115,25 Q110,35 100,30" stroke="#8b4513" stroke-width="3" fill="none"/>
+  </g>
+  
+  <!-- Photo Frames -->
+  <g transform="translate(50, 180)">
+    <!-- Photo 1 - Saudi Heritage -->
+    <rect x="0" y="0" width="60" height="45" fill="#fff" stroke="#2d3748" stroke-width="2"/>
+    <rect x="5" y="5" width="50" height="35" fill="#f7fafc"/>
+    <!-- Palm Tree Silhouette -->
+    <g transform="translate(25, 20)">
+      <rect x="-1" y="0" width="2" height="15" fill="#2d3748"/>
+      <path d="M0,0 Q-8,-5 -12,0 Q-8,3 0,0" fill="#38a169"/>
+      <path d="M0,0 Q8,-5 12,0 Q8,3 0,0" fill="#38a169"/>
+      <path d="M0,0 Q-3,-8 0,-12 Q3,-8 0,0" fill="#38a169"/>
+    </g>
+  </g>
+  
+  <g transform="translate(130, 180)">
+    <!-- Photo 2 - Korean Architecture -->
+    <rect x="0" y="0" width="60" height="45" fill="#fff" stroke="#2d3748" stroke-width="2"/>
+    <rect x="5" y="5" width="50" height="35" fill="#f7fafc"/>
+    <!-- Traditional Korean Roof -->
+    <g transform="translate(30, 25)">
+      <path d="M-20,0 L-15,-8 L15,-8 L20,0 Z" fill="#e53e3e"/>
+      <rect x="-15" y="0" width="30" height="10" fill="#8b4513"/>
+      <rect x="-12" y="10" width="24" height="8" fill="#654321"/>
+    </g>
+  </g>
+  
+  <g transform="translate(210, 180)">
+    <!-- Photo 3 - Fusion Culture -->
+    <rect x="0" y="0" width="60" height="45" fill="#fff" stroke="#2d3748" stroke-width="2"/>
+    <rect x="5" y="5" width="50" height="35" fill="#f7fafc"/>
+    <!-- Cultural Bridge -->
+    <g transform="translate(30, 25)">
+      <ellipse cx="-15" cy="0" rx="8" ry="5" fill="#d69e2e"/>
+      <ellipse cx="15" cy="0" rx="8" ry="5" fill="#3182ce"/>
+      <path d="M-7,0 Q0,-5 7,0" stroke="#4a5568" stroke-width="2" fill="none"/>
+    </g>
+  </g>
+  
+  <!-- Camera Equipment -->
+  <g transform="translate(300, 140)">
+    <!-- Tripod -->
+    <line x1="0" y1="0" x2="-15" y2="40" stroke="#2d3748" stroke-width="3"/>
+    <line x1="0" y1="0" x2="15" y2="40" stroke="#2d3748" stroke-width="3"/>
+    <line x1="0" y1="0" x2="0" y2="45" stroke="#2d3748" stroke-width="3"/>
+    <circle cx="0" cy="0" r="5" fill="#4a5568"/>
+  </g>
+  
+  <!-- Light Rays -->
+  <g opacity="0.4" filter="url(#glow)">
+    <path d="M185,120 L120,80 L125,85 L185,125 Z" fill="url(#flashGrad)"/>
+    <path d="M185,120 L120,160 L125,155 L185,115 Z" fill="url(#flashGrad)"/>
+    <path d="M185,120 L250,80 L245,85 L185,125 Z" fill="url(#flashGrad)"/>
+    <path d="M185,120 L250,160 L245,155 L185,115 Z" fill="url(#flashGrad)"/>
+  </g>
+  
+  <!-- Decorative Elements -->
+  <g opacity="0.2">
+    <!-- Arabic Pattern -->
+    <g transform="translate(320, 60)">
+      <circle cx="0" cy="0" r="8" fill="none" stroke="#d69e2e" stroke-width="1"/>
+      <circle cx="0" cy="0" r="4" fill="#d69e2e"/>
+    </g>
+    
+    <!-- Korean Pattern -->
+    <g transform="translate(80, 60)">
+      <rect x="-6" y="-6" width="12" height="12" fill="none" stroke="#3182ce" stroke-width="1"/>
+      <circle cx="0" cy="0" r="3" fill="#3182ce"/>
+    </g>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="30" text-anchor="middle" font-family="Arial, sans-serif" 
+        font-size="16" font-weight="bold" fill="#2d3748">التصوير الفوتوغرافي</text>
+  <text x="200" y="285" text-anchor="middle" font-family="Arial, sans-serif" 
+        font-size="12" fill="#4a5568">Photography</text>
+  
+  <!-- Animation -->
+  <animateTransform attributeName="transform" type="scale" 
+                    values="1;1.02;1" dur="4s" repeatCount="indefinite"/>
+</svg>

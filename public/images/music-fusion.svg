@@ -1,0 +1,85 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="musicGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#A855F7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C084FC;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="stageGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#1F2937;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#111827;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#stageGradient)"/>
+  
+  <!-- Stage lights -->
+  <circle cx="100" cy="50" r="15" fill="#FCD34D" opacity="0.8"/>
+  <circle cx="200" cy="40" r="18" fill="#F59E0B" opacity="0.7"/>
+  <circle cx="300" cy="55" r="12" fill="#FBBF24" opacity="0.9"/>
+  
+  <!-- Light beams -->
+  <polygon points="100,65 85,250 115,250" fill="#FCD34D" opacity="0.3"/>
+  <polygon points="200,58 180,250 220,250" fill="#F59E0B" opacity="0.3"/>
+  <polygon points="300,67 285,250 315,250" fill="#FBBF24" opacity="0.3"/>
+  
+  <!-- Musical notes floating -->
+  <g fill="url(#musicGradient)" opacity="0.8">
+    <!-- Treble clef -->
+    <path d="M50,120 Q60,110 65,120 Q70,130 65,140 Q60,150 50,140 Q45,130 50,120" transform="scale(1.5)"/>
+    
+    <!-- Musical notes -->
+    <circle cx="150" cy="100" r="8"/>
+    <rect x="158" y="70" width="2" height="30"/>
+    <path d="M160,70 Q170,65 175,70 Q170,75 160,80" fill="url(#musicGradient)"/>
+    
+    <circle cx="250" cy="130" r="8"/>
+    <rect x="258" y="100" width="2" height="30"/>
+    
+    <circle cx="320" cy="110" r="8"/>
+    <rect x="328" y="80" width="2" height="30"/>
+    <path d="M330,80 Q340,75 345,80 Q340,85 330,90" fill="url(#musicGradient)"/>
+  </g>
+  
+  <!-- Traditional instruments silhouettes -->
+  <!-- Oud (Arabic lute) -->
+  <g transform="translate(80,180)" fill="#8B4513" opacity="0.7">
+    <ellipse cx="0" cy="0" rx="25" ry="35"/>
+    <rect x="-2" y="-35" width="4" height="40"/>
+    <circle cx="0" cy="-35" r="6"/>
+    <!-- Strings -->
+    <line x1="-15" y1="-20" x2="-15" y2="-40" stroke="#D4AF37" stroke-width="1"/>
+    <line x1="-5" y1="-20" x2="-5" y2="-40" stroke="#D4AF37" stroke-width="1"/>
+    <line x1="5" y1="-20" x2="5" y2="-40" stroke="#D4AF37" stroke-width="1"/>
+    <line x1="15" y1="-20" x2="15" y2="-40" stroke="#D4AF37" stroke-width="1"/>
+  </g>
+  
+  <!-- Korean traditional drum (Janggu) -->
+  <g transform="translate(300,200)" fill="#8B4513" opacity="0.7">
+    <ellipse cx="0" cy="0" rx="30" ry="15"/>
+    <rect x="-25" y="-8" width="50" height="16"/>
+    <ellipse cx="-25" cy="0" rx="8" ry="15"/>
+    <ellipse cx="25" cy="0" rx="8" ry="15"/>
+    <!-- Drumsticks -->
+    <rect x="-40" y="-25" width="2" height="20" fill="#D2691E" transform="rotate(-30)"/>
+    <rect x="35" y="-25" width="2" height="20" fill="#D2691E" transform="rotate(30)"/>
+  </g>
+  
+  <!-- Sound waves -->
+  <g stroke="url(#musicGradient)" stroke-width="2" fill="none" opacity="0.6">
+    <path d="M200,150 Q220,140 240,150 Q260,160 280,150"/>
+    <path d="M180,170 Q200,160 220,170 Q240,180 260,170"/>
+    <path d="M160,190 Q180,180 200,190 Q220,200 240,190"/>
+  </g>
+  
+  <!-- Cultural fusion symbol -->
+  <g transform="translate(200,220)">
+    <!-- Saudi colors (green and gold) -->
+    <circle cx="-15" cy="0" r="12" fill="#22C55E" opacity="0.8"/>
+    <!-- Korean colors (red and blue) -->
+    <circle cx="15" cy="0" r="12" fill="#EF4444" opacity="0.8"/>
+    <!-- Intersection -->
+    <circle cx="0" cy="0" r="8" fill="#8B5CF6" opacity="0.9"/>
+  </g>
+</svg>

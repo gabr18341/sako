@@ -1,0 +1,109 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f8f5f0"/>
+  
+  <!-- Korean table mat -->
+  <rect x="50" y="180" width="300" height="100" rx="15" fill="#8B4513"/>
+  <rect x="55" y="175" width="290" height="95" rx="12" fill="#A0522D"/>
+  
+  <!-- Traditional Korean pattern on mat -->
+  <g stroke="#654321" stroke-width="1" fill="none">
+    <path d="M70 190 L90 210 L110 190 L130 210 L150 190"/>
+    <path d="M250 190 L270 210 L290 190 L310 210 L330 190"/>
+  </g>
+  
+  <!-- Main plate -->
+  <circle cx="200" cy="160" r="80" fill="#2F4F4F"/>
+  <circle cx="200" cy="160" r="75" fill="#F5F5DC"/>
+  
+  <!-- Kabsa rice with Korean twist -->
+  <circle cx="200" cy="165" r="60" fill="#FFE4B5"/>
+  
+  <!-- Korean-style meat (bulgogi style) -->
+  <g>
+    <ellipse cx="180" cy="140" rx="12" ry="8" fill="#8B4513"/>
+    <ellipse cx="220" cy="145" rx="10" ry="6" fill="#A0522D"/>
+    <ellipse cx="190" cy="170" rx="8" ry="5" fill="#654321"/>
+    <ellipse cx="210" cy="180" rx="11" ry="7" fill="#8B4513"/>
+    <!-- Sesame seeds on meat -->
+    <circle cx="185" cy="142" r="1" fill="#F5DEB3"/>
+    <circle cx="215" cy="147" r="1" fill="#F5DEB3"/>
+    <circle cx="205" cy="182" r="1" fill="#F5DEB3"/>
+  </g>
+  
+  <!-- Korean vegetables mixed in -->
+  <g>
+    <!-- Kimchi pieces -->
+    <rect x="170" y="150" width="8" height="4" fill="#DC143C"/>
+    <rect x="225" y="160" width="6" height="3" fill="#B22222"/>
+    <!-- Korean spinach -->
+    <circle cx="160" cy="170" r="4" fill="#228B22"/>
+    <circle cx="240" cy="155" r="3" fill="#32CD32"/>
+    <!-- Bean sprouts -->
+    <ellipse cx="185" cy="185" rx="3" ry="8" fill="#FFFAF0"/>
+    <ellipse cx="215" cy="165" rx="2" ry="6" fill="#F5F5DC"/>
+  </g>
+  
+  <!-- Gochujang drizzle -->
+  <g stroke="#DC143C" stroke-width="2" fill="none">
+    <path d="M160 130 Q180 135 200 130 Q220 125 240 130"/>
+    <circle cx="170" cy="132" r="1" fill="#8B0000"/>
+    <circle cx="210" cy="128" r="1" fill="#8B0000"/>
+    <circle cx="230" cy="131" r="1" fill="#8B0000"/>
+  </g>
+  
+  <!-- Korean side dishes -->
+  <g transform="translate(100, 120)">
+    <!-- Small kimchi bowl -->
+    <circle cx="0" cy="0" r="15" fill="#8B0000"/>
+    <circle cx="0" cy="0" r="12" fill="#DC143C"/>
+    <rect x="-6" y="-3" width="3" height="8" fill="#B22222"/>
+    <rect x="2" y="-5" width="2" height="6" fill="#8B0000"/>
+  </g>
+  
+  <g transform="translate(300, 130)">
+    <!-- Pickled radish -->
+    <circle cx="0" cy="0" r="12" fill="#FFD700"/>
+    <circle cx="0" cy="0" r="8" fill="#FFFF99"/>
+    <rect x="-4" y="-2" width="2" height="4" fill="#F0E68C"/>
+    <rect x="2" y="-3" width="2" height="5" fill="#F0E68C"/>
+  </g>
+  
+  <!-- Korean chopsticks -->
+  <g transform="translate(120, 220)">
+    <rect x="0" y="0" width="60" height="1.5" fill="#C0C0C0"/>
+    <rect x="0" y="3" width="60" height="1.5" fill="#C0C0C0"/>
+    <!-- Korean pattern on ends -->
+    <rect x="0" y="-1" width="6" height="4" fill="#8B4513"/>
+    <rect x="0" y="2" width="6" height="4" fill="#8B4513"/>
+  </g>
+  
+  <!-- Korean spoon -->
+  <g transform="translate(200, 240)">
+    <ellipse cx="0" cy="0" rx="6" ry="10" fill="#C0C0C0"/>
+    <rect x="-1" y="10" width="2" height="20" fill="#C0C0C0"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="40" text-anchor="middle" font-family="serif" font-size="20" fill="#8B4513" font-weight="bold">الكبسة الكورية</text>
+  <text x="200" y="60" text-anchor="middle" font-family="serif" font-size="14" fill="#666">Korean Kabsa</text>
+  
+  <!-- Steam effect -->
+  <g stroke="#E0E0E0" stroke-width="1" fill="none" opacity="0.7">
+    <path d="M180 100 Q185 90 180 80 Q175 70 180 60">
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M200 95 Q205 85 200 75 Q195 65 200 55">
+      <animate attributeName="opacity" values="0.7;0.3;0.7" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M220 100 Q225 90 220 80 Q215 70 220 60">
+      <animate attributeName="opacity" values="0.5;0.8;0.5" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Decorative Korean-Arabic pattern -->
+  <g stroke="#B8860B" stroke-width="2" fill="none">
+    <path d="M20 20 Q30 10 40 20 L50 30 L60 20 Q70 10 80 20"/>
+    <path d="M320 20 L330 30 L340 20 Q350 10 360 20 L370 30 L380 20"/>
+  </g>
+</svg>

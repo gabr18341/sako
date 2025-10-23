@@ -1,0 +1,148 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="clayGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d69e2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#b7791f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#975a16;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="glazeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3182ce;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#2c5282;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#2a4365;stop-opacity:0.8" />
+    </radialGradient>
+    <radialGradient id="potGrad" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#e2e8f0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#cbd5e0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a0aec0;stop-opacity:1" />
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f7fafc"/>
+  
+  <!-- Workshop Background -->
+  <rect x="0" y="200" width="400" height="100" fill="#8b4513" opacity="0.3"/>
+  
+  <!-- Main Pottery Piece -->
+  <g transform="translate(200, 180)" filter="url(#shadow)">
+    <!-- Pot Base -->
+    <ellipse cx="0" cy="40" rx="45" ry="8" fill="#2d3748" opacity="0.3"/>
+    
+    <!-- Pot Body -->
+    <path d="M-40,40 Q-45,20 -35,0 Q-30,-15 -20,-20 Q0,-25 20,-20 Q30,-15 35,0 Q45,20 40,40 Z" 
+          fill="url(#potGrad)"/>
+    
+    <!-- Pot Rim -->
+    <ellipse cx="0" cy="-20" rx="22" ry="4" fill="#cbd5e0"/>
+    <ellipse cx="0" cy="-22" rx="22" ry="4" fill="#e2e8f0"/>
+    
+    <!-- Traditional Korean Pattern -->
+    <g opacity="0.7">
+      <!-- Celadon Glaze Effect -->
+      <path d="M-30,10 Q-20,5 -10,10 Q0,15 10,10 Q20,5 30,10" 
+            stroke="url(#glazeGrad)" stroke-width="2" fill="none"/>
+      <path d="M-25,20 Q-15,15 -5,20 Q5,25 15,20 Q25,15 35,20" 
+            stroke="url(#glazeGrad)" stroke-width="2" fill="none"/>
+      
+      <!-- Traditional Motifs -->
+      <circle cx="-15" cy="0" r="3" fill="url(#glazeGrad)"/>
+      <circle cx="15" cy="5" r="3" fill="url(#glazeGrad)"/>
+      <circle cx="0" cy="25" r="2" fill="url(#glazeGrad)"/>
+    </g>
+  </g>
+  
+  <!-- Pottery Wheel -->
+  <g transform="translate(120, 220)">
+    <!-- Wheel Base -->
+    <ellipse cx="0" cy="0" rx="30" ry="6" fill="#654321"/>
+    <ellipse cx="0" cy="-2" rx="30" ry="6" fill="#8b4513"/>
+    
+    <!-- Wheel Top -->
+    <ellipse cx="0" cy="-10" rx="25" ry="5" fill="#a0522d"/>
+    <ellipse cx="0" cy="-12" rx="25" ry="5" fill="#cd853f"/>
+    
+    <!-- Clay on Wheel -->
+    <ellipse cx="0" cy="-15" rx="12" ry="3" fill="url(#clayGrad)"/>
+    
+    <!-- Wheel Animation -->
+    <animateTransform attributeName="transform" type="rotate" 
+                      values="0 0 -10;360 0 -10" dur="4s" repeatCount="indefinite"/>
+  </g>
+  
+  <!-- Potter's Tools -->
+  <g transform="translate(300, 200)">
+    <!-- Shaping Tool -->
+    <rect x="0" y="0" width="2" height="25" fill="#8b4513"/>
+    <ellipse cx="1" cy="-2" rx="3" ry="5" fill="#654321"/>
+    
+    <!-- Trimming Tool -->
+    <rect x="10" y="5" width="2" height="20" fill="#8b4513"/>
+    <path d="M11,-2 L9,2 L13,2 Z" fill="#c0392b"/>
+    
+    <!-- Brush -->
+    <rect x="20" y="8" width="1.5" height="17" fill="#8b4513"/>
+    <ellipse cx="20.75" cy="6" rx="2" ry="4" fill="#2d3748"/>
+  </g>
+  
+  <!-- Finished Pottery Display -->
+  <g transform="translate(80, 120)">
+    <!-- Small Bowl -->
+    <ellipse cx="0" cy="20" rx="15" ry="3" fill="#2d3748" opacity="0.2"/>
+    <path d="M-12,20 Q-15,10 -8,5 Q0,0 8,5 Q15,10 12,20 Z" fill="url(#potGrad)"/>
+    <ellipse cx="0" cy="5" rx="8" ry="2" fill="#e2e8f0"/>
+    
+    <!-- Decorative Pattern -->
+    <circle cx="-5" cy="12" r="1.5" fill="url(#glazeGrad)"/>
+    <circle cx="5" cy="15" r="1.5" fill="url(#glazeGrad)"/>
+  </g>
+  
+  <g transform="translate(320, 100)">
+    <!-- Vase -->
+    <ellipse cx="0" cy="35" rx="12" ry="2" fill="#2d3748" opacity="0.2"/>
+    <path d="M-10,35 Q-12,20 -8,5 Q-5,-5 0,-8 Q5,-5 8,5 Q12,20 10,35 Z" fill="url(#potGrad)"/>
+    <ellipse cx="0" cy="-8" rx="5" ry="2" fill="#e2e8f0"/>
+    
+    <!-- Neck -->
+    <rect x="-3" y="-15" width="6" height="7" fill="url(#potGrad)"/>
+    <ellipse cx="0" cy="-15" rx="4" ry="2" fill="#e2e8f0"/>
+  </g>
+  
+  <!-- Korean Traditional Elements -->
+  <g transform="translate(50, 60)" opacity="0.4">
+    <!-- Hanbok Pattern -->
+    <path d="M0,0 Q10,-5 20,0 Q30,5 40,0" stroke="#e53e3e" stroke-width="2" fill="none"/>
+    <circle cx="10" cy="10" r="3" fill="#3182ce"/>
+    <circle cx="30" cy="10" r="3" fill="#d69e2e"/>
+  </g>
+  
+  <!-- Clay Texture -->
+  <g opacity="0.1">
+    <circle cx="150" cy="80" r="2" fill="#8b4513"/>
+    <circle cx="250" cy="60" r="1.5" fill="#8b4513"/>
+    <circle cx="180" cy="40" r="1" fill="#8b4513"/>
+    <circle cx="280" cy="120" r="2" fill="#8b4513"/>
+  </g>
+  
+  <!-- Steam/Kiln Effect -->
+  <g opacity="0.3">
+    <path d="M160,50 Q165,40 170,50 Q175,40 180,50" stroke="#cbd5e0" stroke-width="1" fill="none">
+      <animate attributeName="opacity" values="0.3;0.1;0.3" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M220,40 Q225,30 230,40 Q235,30 240,40" stroke="#cbd5e0" stroke-width="1" fill="none">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="25" text-anchor="middle" font-family="Arial, sans-serif" 
+        font-size="14" font-weight="bold" fill="#2d3748">الفخار الكوري التقليدي</text>
+  <text x="200" y="290" text-anchor="middle" font-family="Arial, sans-serif" 
+        font-size="10" fill="#4a5568">Korean Pottery</text>
+  
+  <!-- Overall Animation -->
+  <animateTransform attributeName="transform" type="scale" 
+                    values="1;1.005;1" dur="8s" repeatCount="indefinite"/>
+</svg>

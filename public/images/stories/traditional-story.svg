@@ -1,0 +1,110 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="storyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2c1810;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#4a2c1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a0f08;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="fireGlow" cx="50%" cy="70%" r="40%">
+      <stop offset="0%" style="stop-color:#ff6b35;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#ff8c42;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#ff6b35;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="400" height="300" fill="url(#storyBg)"/>
+  <ellipse cx="200" cy="220" rx="150" ry="60" fill="url(#fireGlow)"/>
+  
+  <!-- Desert Scene -->
+  <g>
+    <!-- Sand Dunes -->
+    <path d="M0 200 Q100 180 200 200 Q300 220 400 200 L400 300 L0 300 Z" fill="#D2B48C" opacity="0.3"/>
+    <path d="M0 220 Q150 200 300 220 Q350 230 400 220 L400 300 L0 300 Z" fill="#DEB887" opacity="0.2"/>
+  </g>
+  
+  <!-- Campfire -->
+  <g transform="translate(200, 220)">
+    <!-- Fire -->
+    <path d="M-15 20 Q-10 0 0 10 Q10 0 15 20 Q10 30 0 25 Q-10 30 -15 20" fill="#FF6B35"/>
+    <path d="M-10 15 Q-5 5 0 10 Q5 5 10 15 Q5 20 0 18 Q-5 20 -10 15" fill="#FF8C42"/>
+    <path d="M-5 12 Q0 8 5 12 Q3 15 0 14 Q-3 15 -5 12" fill="#FFD700"/>
+    
+    <!-- Wood -->
+    <ellipse cx="-8" cy="25" rx="12" ry="3" fill="#8B4513"/>
+    <ellipse cx="8" cy="25" rx="12" ry="3" fill="#8B4513"/>
+    <ellipse cx="0" cy="28" rx="15" ry="3" fill="#654321"/>
+  </g>
+  
+  <!-- Storyteller -->
+  <g transform="translate(120, 140)">
+    <!-- Body -->
+    <ellipse cx="0" cy="40" rx="20" ry="30" fill="#8B4513"/>
+    <!-- Head -->
+    <circle cx="0" cy="0" r="15" fill="#DEB887"/>
+    <!-- Traditional Headwear -->
+    <path d="M-15 -10 Q0 -25 15 -10 Q10 -5 0 -8 Q-10 -5 -15 -10" fill="#FFFFFF"/>
+    <!-- Arms -->
+    <ellipse cx="-25" cy="20" rx="8" ry="20" fill="#DEB887" transform="rotate(-30)"/>
+    <ellipse cx="25" cy="20" rx="8" ry="20" fill="#DEB887" transform="rotate(30)"/>
+    <!-- Traditional Robe -->
+    <path d="M-20 30 Q0 25 20 30 L15 70 L-15 70 Z" fill="#4A4A4A"/>
+  </g>
+  
+  <!-- Listeners -->
+  <g transform="translate(280, 160)">
+    <!-- Person 1 -->
+    <circle cx="0" cy="0" r="12" fill="#DEB887"/>
+    <ellipse cx="0" cy="25" rx="15" ry="20" fill="#654321"/>
+    
+    <!-- Person 2 -->
+    <circle cx="30" cy="5" r="10" fill="#DEB887"/>
+    <ellipse cx="30" cy="25" rx="12" ry="18" fill="#8B4513"/>
+  </g>
+  
+  <!-- Story Elements Floating -->
+  <g opacity="0.7">
+    <!-- Magic Carpet -->
+    <g transform="translate(80, 80)">
+      <ellipse cx="0" cy="0" rx="25" ry="8" fill="#8B0000"/>
+      <rect x="-20" y="-3" width="40" height="6" fill="#DAA520"/>
+      <line x1="-15" y1="-2" x2="15" y2="-2" stroke="#FFD700" stroke-width="1"/>
+      <line x1="-15" y1="2" x2="15" y2="2" stroke="#FFD700" stroke-width="1"/>
+    </g>
+    
+    <!-- Genie Lamp -->
+    <g transform="translate(320, 100)">
+      <ellipse cx="0" cy="5" rx="12" ry="8" fill="#DAA520"/>
+      <path d="M-8 0 Q-5 -8 0 -5 Q5 -8 8 0" fill="#DAA520"/>
+      <circle cx="8" cy="2" r="3" fill="#FFD700"/>
+    </g>
+    
+    <!-- Stars -->
+    <g fill="#FFD700">
+      <path d="M50 50 L52 56 L58 56 L53 60 L55 66 L50 62 L45 66 L47 60 L42 56 L48 56 Z"/>
+      <path d="M350 60 L352 66 L358 66 L353 70 L355 76 L350 72 L345 76 L347 70 L342 66 L348 66 Z"/>
+      <path d="M150 40 L152 46 L158 46 L153 50 L155 56 L150 52 L145 56 L147 50 L142 46 L148 46 Z"/>
+    </g>
+  </g>
+  
+  <!-- Arabic Title -->
+  <text x="200" y="30" text-anchor="middle" fill="#FFD700" font-family="Arial" font-size="20" font-weight="bold">
+    القصص التراثية
+  </text>
+  
+  <!-- Decorative Border -->
+  <g stroke="#DAA520" stroke-width="2" fill="none" opacity="0.6">
+    <rect x="10" y="10" width="380" height="280" rx="10"/>
+    <path d="M30 20 L50 20 M350 20 L370 20"/>
+    <path d="M30 280 L50 280 M350 280 L370 280"/>
+  </g>
+  
+  <!-- Speech Bubbles -->
+  <g opacity="0.5">
+    <ellipse cx="160" cy="100" rx="20" ry="10" fill="#FFFFFF" stroke="#DAA520" stroke-width="1"/>
+    <path d="M150 105 L145 115 L155 110 Z" fill="#FFFFFF"/>
+    
+    <ellipse cx="240" cy="120" rx="15" ry="8" fill="#FFFFFF" stroke="#DAA520" stroke-width="1"/>
+    <path d="M235 125 L230 135 L240 130 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

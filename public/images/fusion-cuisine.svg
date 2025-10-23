@@ -1,0 +1,110 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f4f1e8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f8f5f0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f4f1e8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Fusion plate - combining both cultures -->
+  <circle cx="200" cy="180" r="70" fill="#2F4F4F"/>
+  <circle cx="200" cy="180" r="65" fill="#F5F5DC"/>
+  
+  <!-- Left side - Saudi elements -->
+  <g>
+    <!-- Kabsa rice -->
+    <path d="M200 115 A65 65 0 0 0 135 180 L200 180 Z" fill="#FFE4B5"/>
+    <!-- Meat pieces -->
+    <circle cx="160" cy="150" r="6" fill="#8B4513"/>
+    <circle cx="170" cy="165" r="5" fill="#A0522D"/>
+    <!-- Dates -->
+    <ellipse cx="150" cy="140" rx="4" ry="6" fill="#8B4513"/>
+    <ellipse cx="145" cy="155" rx="3" ry="5" fill="#654321"/>
+  </g>
+  
+  <!-- Right side - Korean elements -->
+  <g>
+    <!-- Korean vegetables -->
+    <path d="M200 115 A65 65 0 0 1 265 180 L200 180 Z" fill="#FFFAF0"/>
+    <!-- Kimchi -->
+    <rect x="220" y="140" width="15" height="8" fill="#DC143C"/>
+    <rect x="240" y="145" width="12" height="6" fill="#B22222"/>
+    <!-- Korean vegetables -->
+    <circle cx="235" cy="160" r="4" fill="#32CD32"/>
+    <circle cx="250" cy="150" r="3" fill="#FFD700"/>
+    <!-- Gochujang dot -->
+    <circle cx="245" cy="170" r="2" fill="#8B0000"/>
+  </g>
+  
+  <!-- Center fusion element -->
+  <circle cx="200" cy="180" r="15" fill="#FF6347"/>
+  <circle cx="200" cy="180" r="10" fill="#FFD700"/>
+  <text x="200" y="185" text-anchor="middle" font-family="serif" font-size="8" fill="#8B4513">융합</text>
+  
+  <!-- Saudi coffee pot (left) -->
+  <g transform="translate(100, 120)">
+    <ellipse cx="0" cy="15" rx="15" ry="20" fill="#B8860B"/>
+    <path d="M-15 5 Q-25 2 -22 -2" stroke="#B8860B" stroke-width="2" fill="none"/>
+    <path d="M12 8 Q22 12 18 22" stroke="#B8860B" stroke-width="2" fill="none"/>
+    <ellipse cx="0" cy="-5" rx="12" ry="5" fill="#DAA520"/>
+  </g>
+  
+  <!-- Korean teapot (right) -->
+  <g transform="translate(300, 120)">
+    <circle cx="0" cy="15" r="18" fill="#8B4513"/>
+    <rect x="-2" y="-8" width="4" height="15" fill="#A0522D"/>
+    <circle cx="0" cy="-8" r="6" fill="#654321"/>
+    <path d="M18 10 Q28 8 25 20" stroke="#8B4513" stroke-width="3" fill="none"/>
+    <rect x="-18" y="12" width="8" height="3" fill="#A0522D"/>
+  </g>
+  
+  <!-- Fusion chopsticks and spoon -->
+  <g transform="translate(150, 250)">
+    <!-- Golden chopsticks -->
+    <rect x="0" y="0" width="60" height="1.5" fill="#DAA520"/>
+    <rect x="0" y="3" width="60" height="1.5" fill="#DAA520"/>
+    <!-- Arabic pattern on chopsticks -->
+    <rect x="0" y="-1" width="6" height="4" fill="#B8860B"/>
+    <rect x="0" y="2" width="6" height="4" fill="#B8860B"/>
+  </g>
+  
+  <!-- Traditional spoon with Korean design -->
+  <g transform="translate(220, 260)">
+    <ellipse cx="0" cy="0" rx="6" ry="9" fill="#C0C0C0"/>
+    <rect x="-1" y="9" width="2" height="20" fill="#C0C0C0"/>
+    <circle cx="0" cy="0" r="2" fill="#FFD700"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="40" text-anchor="middle" font-family="serif" font-size="18" fill="#8B4513" font-weight="bold">المطبخ المدمج</text>
+  <text x="200" y="60" text-anchor="middle" font-family="serif" font-size="14" fill="#666">Fusion Cuisine</text>
+  
+  <!-- Decorative border combining both patterns -->
+  <g stroke="#B8860B" stroke-width="2" fill="none">
+    <!-- Arabic pattern (left) -->
+    <path d="M20 20 Q30 10 40 20 Q50 30 60 20"/>
+    <!-- Korean pattern (right) -->
+    <path d="M340 20 L350 30 L360 20 L370 30 L380 20"/>
+    <!-- Bottom -->
+    <path d="M20 280 Q30 270 40 280 L50 270 L60 280"/>
+    <path d="M340 280 L350 270 L360 280 L370 270 L380 280"/>
+  </g>
+  
+  <!-- Cultural symbols -->
+  <g transform="translate(50, 80)">
+    <!-- Saudi palm -->
+    <rect x="0" y="10" width="3" height="20" fill="#8B4513"/>
+    <path d="M1.5 10 Q-5 5 -3 0 Q1.5 5 6 0 Q8 5 1.5 10" fill="#228B22"/>
+  </g>
+  
+  <g transform="translate(350, 80)">
+    <!-- Korean symbol -->
+    <circle cx="0" cy="0" r="12" stroke="#8B4513" stroke-width="2" fill="none"/>
+    <path d="M-8 0 A8 8 0 0 1 8 0 A8 8 0 0 1 -8 0" fill="#8B4513"/>
+    <circle cx="-4" cy="0" r="2" fill="#f8f5f0"/>
+    <circle cx="4" cy="0" r="2" fill="#8B4513"/>
+  </g>
+</svg>

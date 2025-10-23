@@ -1,0 +1,121 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="paperGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FEF7CD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FDE68A;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="inkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1F2937;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#374151;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Paper background -->
+  <rect width="400" height="300" fill="url(#paperGradient)" rx="10"/>
+  
+  <!-- Paper texture lines -->
+  <g stroke="#E5E7EB" stroke-width="1" opacity="0.3">
+    <line x1="50" y1="50" x2="350" y2="50"/>
+    <line x1="50" y1="80" x2="350" y2="80"/>
+    <line x1="50" y1="110" x2="350" y2="110"/>
+    <line x1="50" y1="140" x2="350" y2="140"/>
+    <line x1="50" y1="170" x2="350" y2="170"/>
+    <line x1="50" y1="200" x2="350" y2="200"/>
+    <line x1="50" y1="230" x2="350" y2="230"/>
+  </g>
+  
+  <!-- Arabic calligraphy - "سلام" (Peace) -->
+  <g fill="url(#inkGradient)" transform="translate(80,80)">
+    <!-- س (Seen) -->
+    <path d="M0,40 Q20,20 40,40 Q60,60 80,40 Q90,35 95,40" stroke="url(#inkGradient)" stroke-width="4" fill="none"/>
+    <circle cx="25" cy="45" r="2"/>
+    <circle cx="55" cy="45" r="2"/>
+    <circle cx="85" cy="45" r="2"/>
+    
+    <!-- ل (Lam) -->
+    <path d="M110,20 L110,60 Q115,65 120,60" stroke="url(#inkGradient)" stroke-width="4" fill="none"/>
+    
+    <!-- ا (Alif) -->
+    <line x1="140" y1="25" x2="140" y2="65" stroke="url(#inkGradient)" stroke-width="4"/>
+    
+    <!-- م (Meem) -->
+    <path d="M160,40 Q180,20 200,40 Q210,50 200,60 Q180,70 160,60" stroke="url(#inkGradient)" stroke-width="4" fill="none"/>
+    <circle cx="180" cy="65" r="2"/>
+  </g>
+  
+  <!-- Korean Hangeul - "평화" (Peace) -->
+  <g fill="url(#inkGradient)" transform="translate(100,140)">
+    <!-- 평 (Pyeong) -->
+    <g transform="translate(0,0)">
+      <!-- ㅍ -->
+      <rect x="0" y="0" width="25" height="3"/>
+      <rect x="0" y="15" width="25" height="3"/>
+      <rect x="0" y="0" width="3" height="30"/>
+      <rect x="22" y="0" width="3" height="30"/>
+      <rect x="11" y="8" width="3" height="14"/>
+      
+      <!-- ㅕ -->
+      <rect x="30" y="5" width="3" height="20"/>
+      <rect x="35" y="0" width="8" height="3"/>
+      <rect x="35" y="12" width="8" height="3"/>
+      
+      <!-- ㅇ -->
+      <circle cx="50" cy="15" r="8" stroke="url(#inkGradient)" stroke-width="3" fill="none"/>
+    </g>
+    
+    <!-- 화 (Hwa) -->
+    <g transform="translate(80,0)">
+      <!-- ㅎ -->
+      <circle cx="8" cy="8" r="6" stroke="url(#inkGradient)" stroke-width="3" fill="none"/>
+      <rect x="0" y="20" width="16" height="3"/>
+      <rect x="7" y="14" width="3" height="12"/>
+      
+      <!-- ㅘ -->
+      <rect x="20" y="5" width="3" height="20"/>
+      <rect x="25" y="0" width="8" height="3"/>
+      <rect x="25" y="12" width="8" height="3"/>
+      <rect x="35" y="18" width="8" height="3"/>
+    </g>
+  </g>
+  
+  <!-- Decorative border -->
+  <g stroke="url(#inkGradient)" stroke-width="2" fill="none" opacity="0.6">
+    <rect x="20" y="20" width="360" height="260" rx="15"/>
+    
+    <!-- Corner decorations -->
+    <g transform="translate(30,30)">
+      <path d="M0,0 Q10,0 10,10 Q10,20 0,20"/>
+      <path d="M20,0 Q10,0 10,10 Q10,20 20,20"/>
+    </g>
+    
+    <g transform="translate(350,30)">
+      <path d="M0,0 Q10,0 10,10 Q10,20 0,20"/>
+      <path d="M20,0 Q10,0 10,10 Q10,20 20,20"/>
+    </g>
+    
+    <g transform="translate(30,250)">
+      <path d="M0,0 Q10,0 10,10 Q10,20 0,20"/>
+      <path d="M20,0 Q10,0 10,10 Q10,20 20,20"/>
+    </g>
+    
+    <g transform="translate(350,250)">
+      <path d="M0,0 Q10,0 10,10 Q10,20 0,20"/>
+      <path d="M20,0 Q10,0 10,10 Q10,20 20,20"/>
+    </g>
+  </g>
+  
+  <!-- Ink drops -->
+  <g fill="url(#inkGradient)" opacity="0.3">
+    <circle cx="320" cy="80" r="3"/>
+    <circle cx="340" cy="120" r="2"/>
+    <circle cx="60" cy="200" r="2"/>
+    <ellipse cx="300" cy="220" rx="4" ry="2"/>
+  </g>
+  
+  <!-- Quill pen -->
+  <g transform="translate(320,200)" fill="#8B4513">
+    <ellipse cx="0" cy="0" rx="2" ry="15" fill="#D2691E"/>
+    <path d="M-2,-15 Q0,-25 2,-15 Q4,-20 6,-15 Q4,-10 2,-15 Q0,-10 -2,-15" fill="#92400E"/>
+    <rect x="-1" y="15" width="2" height="20" fill="#374151"/>
+  </g>
+</svg>
