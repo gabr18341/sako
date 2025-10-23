@@ -31,9 +31,9 @@ const Header = () => {
           {/* Logo */}
           <Link href={`/${locale}`} className="flex items-center space-x-2">
             <div className="w-10 h-10 gradient-gold rounded-full flex items-center justify-center">
-              <span className="text-white font-bold text-xl">S</span>
+              <span className="text-yellow-500 font-bold text-xl">S</span>
             </div>
-            <span className="text-2xl font-bold gradient-hero bg-clip-text text-transparent">
+            <span className="text-2xl font-bold gradient-hero bg-clip-text text-gray-900">
               SAKO
             </span>
           </Link>

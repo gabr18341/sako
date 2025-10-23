@@ -23,9 +23,9 @@ const Footer = () => {
           <div className="lg:col-span-2">
             <Link href={`/${locale}`} className="flex items-center space-x-2 mb-4">
               <div className="w-12 h-12 gradient-gold rounded-full flex items-center justify-center">
-                <span className="text-white font-bold text-2xl">S</span>
+                <span className="text-yellow-900 font-bold text-2xl">S</span>
               </div>
-              <span className="text-3xl font-bold gradient-hero bg-clip-text text-transparent">
+              <span className="text-3xl font-bold gradient-hero bg-clip-text text-gray-200">
                 SAKO
               </span>
             </Link>
